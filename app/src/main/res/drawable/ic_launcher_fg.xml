@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A slider thumb sending radio waves. Original drawing. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#111415" android:pathData="M51,34 h6 a3,3 0 0,1 3,3 v44 a3,3 0 0,1 -3,3 h-6 a3,3 0 0,1 -3,-3 v-44 a3,3 0 0,1 3,-3 z" />
+    <path android:fillColor="#B8900A" android:pathData="M34,56 h40 a4,4 0 0,1 4,4 v14 a4,4 0 0,1 -4,4 h-40 a4,4 0 0,1 -4,-4 v-14 a4,4 0 0,1 4,-4 z" />
+    <path android:fillColor="#F5C518" android:pathData="M34,53 h40 a4,4 0 0,1 4,4 v12 a4,4 0 0,1 -4,4 h-40 a4,4 0 0,1 -4,-4 v-12 a4,4 0 0,1 4,-4 z" />
+    <path android:fillColor="#FFDC4D" android:pathData="M42,57 a6,6 0 1,0 0.1,0 z M66,57 a6,6 0 1,0 0.1,0 z" />
+    <path android:strokeColor="#F4F1E8" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M44,43 a14,14 0 0,1 20,0" />
+    <path android:strokeColor="#F4F1E8" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M37,35 a24,24 0 0,1 34,0" />
+</vector>

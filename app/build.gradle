@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'io.github.brickback'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'io.github.brickback'
+        minSdk = 23
+        targetSdk = 35
+        versionCode = 1
+        versionName = '1.0.0'
+    }
+
+    // The release key is never in the repository: it comes from environment variables.
+    // Without it, the release APK is built unsigned.
+    signingConfigs {
+        release {
+            def store = System.getenv('BRICKBACK_KEYSTORE')
+            if (store) {
+                storeFile = file(store)
+                storePassword = System.getenv('BRICKBACK_KEYSTORE_PASSWORD')
+                keyAlias = System.getenv('BRICKBACK_KEY_ALIAS') ?: 'brickback'
+                keyPassword = System.getenv('BRICKBACK_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            if (System.getenv('BRICKBACK_KEYSTORE')) signingConfig = signingConfigs.release
+        }
+    }
+
+    buildFeatures { buildConfig = true }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    lint { disable 'SetTextI18n', 'GradleDependency', 'OldTargetApi' }
+
+    testOptions { unitTests.includeAndroidResources = true }
+}
+
+dependencies {
+    // The app itself uses no library: only the tests do.
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16'
+}
