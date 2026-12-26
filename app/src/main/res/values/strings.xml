@@ -158,4 +158,25 @@
     <string name="w_steer">Steer</string>
     <string name="w_turn">Turn</string>
     <string name="w_winch">Winch</string>
+    <string name="help">Guide</string>
+    <string name="g1_t">1. Add your SBrick</string>
+    <string name="g1_b">Power on the SBrick and keep it close. Open the SBrick tab, tap {add_sbrick}, then tap yours in the list.</string>
+    <string name="g2_t">2. Find what is plugged where</string>
+    <string name="g2_b">In the SBrick tab, tap your SBrick. It has four outputs. Hold an arrow next to an output and watch what moves or lights up, then write its name. Lift the train first, so that it does not run away.</string>
+    <string name="g3_t">3. Create a model</string>
+    <string name="g3_b">In the {models} tab, tap {new_model} and choose the closest one: train, car, crane… If a control moves the wrong thing, change its output as explained in step 5.</string>
+    <string name="g4_t">4. Play</string>
+    <string name="g4_b">Tap a model to open its board. The STOP button stops every motor, light and sound at once. Everything also stops when you leave the app: this is on purpose.</string>
+    <string name="g5_t">5. Change the controls</string>
+    <string name="g5_b">Open the model and tap {edit}. Drag a control to move it, pull its yellow dot to resize it, tap it to change its name, colour or output. {invert} makes a motor turn the other way, and the maximum power keeps a train on its track. {add} puts in a new control. Finish with {save}.</string>
+    <string name="g6_t">6. Change the sounds</string>
+    <string name="g6_b">Tap {edit}, then the sound button. Choose another sound in the list, or tap {my_sound} to use a music or sound file from your device. {listen} plays it. Tap {ok}, then {save}. To give a sound to another button, set what it does to: {does_sound}.</string>
+    <string name="g7_t">7. Sequences</string>
+    <string name="g7_b">A sequence plays steps on its own, such as blinking lights. While editing, tap {more}, then {sequences}, and add the steps. Then set a button to: {does_sequence}.</string>
+    <string name="g8_t">8. Gamepad</string>
+    <string name="g8_b">Connect the gamepad in the settings of your device. Then tap {edit}, tap a control, and at the bottom choose the button or stick that drives it.</string>
+    <string name="g9_t">9. Share a model</string>
+    <string name="g9_b">In the list of models, tap ⋮ then {export_file}, and send that file. The other person opens it with {import_model}. Your own sound files are not included.</string>
+    <string name="g10_t">If it does not work</string>
+    <string name="g10_b">• The SBrick is not found: check its battery, move closer, and close any other app that uses it.\n• It is found but does not connect: switch it off and on again.\n• A control does nothing: it is probably set to another output (steps 2 and 5).\n• The SBrick refuses commands: it may have a password. Open it in the SBrick tab and tap {password}.</string>
 </resources>

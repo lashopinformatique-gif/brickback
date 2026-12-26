@@ -157,4 +157,25 @@
     <string name="w_steer">Dirección</string>
     <string name="w_turn">Girar</string>
     <string name="w_winch">Cabrestante</string>
+    <string name="help">Guía</string>
+    <string name="g1_t">1. Añade tu SBrick</string>
+    <string name="g1_b">Enciende el SBrick y mantenlo cerca. Abre la pestaña SBrick, toca {add_sbrick} y luego toca el tuyo en la lista.</string>
+    <string name="g2_t">2. Descubre qué hay en cada salida</string>
+    <string name="g2_b">En la pestaña SBrick, toca tu SBrick. Tiene cuatro salidas. Mantén pulsada una flecha junto a una salida, mira qué se mueve o se enciende y escribe su nombre. Levanta antes el tren para que no se escape.</string>
+    <string name="g3_t">3. Crea un modelo</string>
+    <string name="g3_b">En la pestaña {models}, toca {new_model} y elige el más parecido: tren, coche, grúa… Si un control mueve lo que no debe, cambia su salida como se explica en el paso 5.</string>
+    <string name="g4_t">4. Juega</string>
+    <string name="g4_b">Toca un modelo para abrir su tablero. El botón STOP para de golpe todos los motores, luces y sonidos. Todo se para también al salir de la aplicación: es intencionado.</string>
+    <string name="g5_t">5. Cambia los controles</string>
+    <string name="g5_b">Abre el modelo y toca {edit}. Arrastra un control para moverlo, tira de su punto amarillo para cambiar el tamaño, tócalo para cambiar el nombre, el color o la salida. {invert} hace girar un motor al revés, y la potencia máxima ayuda a que el tren no descarrile. {add} pone un control nuevo. Termina con {save}.</string>
+    <string name="g6_t">6. Cambia los sonidos</string>
+    <string name="g6_b">Toca {edit} y luego el botón del sonido. Elige otro sonido de la lista o toca {my_sound} para usar un archivo de audio de tu dispositivo. {listen} lo reproduce. Toca {ok} y después {save}. Para dar un sonido a otro botón, en lo que hace elige: {does_sound}.</string>
+    <string name="g7_t">7. Secuencias</string>
+    <string name="g7_b">Una secuencia ejecuta pasos sola, como luces intermitentes. Mientras editas, toca {more}, luego {sequences}, y añade los pasos. Después configura un botón con: {does_sequence}.</string>
+    <string name="g8_t">8. Mando</string>
+    <string name="g8_b">Conecta el mando en los ajustes de tu dispositivo. Luego toca {edit}, toca un control y, abajo del todo, elige el botón o la palanca que lo maneja.</string>
+    <string name="g9_t">9. Comparte un modelo</string>
+    <string name="g9_b">En la lista de modelos, toca ⋮ y luego {export_file}, y envía ese archivo. La otra persona lo abre con {import_model}. Tus propios archivos de audio no se incluyen.</string>
+    <string name="g10_t">Si no funciona</string>
+    <string name="g10_b">• No se encuentra el SBrick: revisa la batería, acércate y cierra cualquier otra aplicación que lo use.\n• Se encuentra pero no se conecta: apágalo y vuelve a encenderlo.\n• Un control no hace nada: seguramente está puesto en otra salida (pasos 2 y 5).\n• El SBrick rechaza las órdenes: puede tener contraseña. Ábrelo en la pestaña SBrick y toca {password}.</string>
 </resources>

@@ -29,6 +29,7 @@ BrickBack garde tout sur votre téléphone. Pas de compte, pas de publicité, pa
 - **Les manettes de jeu** : manches, gâchettes et boutons.
 - **La tension des piles** et la température de chaque SBrick.
 - **Le partage d'un modèle** dans un petit fichier. Vos adresses Bluetooth n'y sont pas.
+- **Un guide intégré** : touchez le point d'interrogation.
 - **10 langues** : français, anglais, espagnol, allemand, néerlandais, italien, portugais, polonais, russe, chinois simplifié.
 
 Un gros bouton STOP est toujours là. Tout s'arrête aussi quand on quitte l'app, quand une manette s'éteint ou quand la connexion est perdue.

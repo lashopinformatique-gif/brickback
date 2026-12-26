@@ -131,6 +131,16 @@ abstract class BaseActivity extends Activity implements Hub.Observer {
     @Override
     public void onRequestPermissionsResult(int code, String[] p, int[] results) { hub.refreshScan(); }
 
+    /** The question mark that opens the guide. */
+    View helpButton() {
+        TextView b = Ui.button(this, "?", Palette.CARD, v -> guide());
+        b.setTextSize(20);
+        b.setContentDescription(getString(R.string.help));
+        return b;
+    }
+
+    void guide() { startActivity(new Intent(this, GuideActivity.class)); }
+
     // ---- small dialogs ----
 
     AlertDialog.Builder dialog(CharSequence title) { return new AlertDialog.Builder(this).setTitle(title); }

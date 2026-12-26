@@ -41,6 +41,7 @@ public final class HomeActivity extends BaseActivity {
         bar.setPadding(Ui.dp(this, 18), 0, Ui.dp(this, 6), 0);
         bar.addView(Ui.title(this, getString(R.string.app_name), 21), Ui.lp(this, 0, 56, 1, 0, 0, 0, 0));
         ((TextView) bar.getChildAt(0)).setGravity(Gravity.CENTER_VERTICAL);
+        bar.addView(helpButton(), Ui.lp(this, 48, 48, 0, 0, 0, 4, 0));
         TextView more = Ui.button(this, "⋮", 0, this::mainMenu);
         more.setTextSize(22);
         more.setContentDescription(getString(R.string.menu));

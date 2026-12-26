@@ -157,4 +157,25 @@
     <string name="w_steer">转向</string>
     <string name="w_turn">旋转</string>
     <string name="w_winch">绞盘</string>
+    <string name="help">使用指南</string>
+    <string name="g1_t">1. 添加您的 SBrick</string>
+    <string name="g1_b">给 SBrick 通电并放在附近。打开 SBrick 标签页，点按{add_sbrick}，然后在列表中点按您的 SBrick。</string>
+    <string name="g2_t">2. 找出哪里接了什么</string>
+    <string name="g2_b">在 SBrick 标签页中点按您的 SBrick。它有四个输出。按住某个输出旁的箭头，看看什么在动或亮起，然后写下名称。请先抬起火车，以免它跑掉。</string>
+    <string name="g3_t">3. 创建模型</string>
+    <string name="g3_b">在{models}标签页中点按{new_model}，选择最接近的一种：火车、汽车、起重机…… 如果某个控件带动了错误的部件，请按第 5 步更改其输出。</string>
+    <string name="g4_t">4. 开始玩</string>
+    <string name="g4_b">点按模型即可打开其面板。STOP 按钮会立即停止所有马达、灯光和声音。离开应用时也会全部停止：这是有意设计的。</string>
+    <string name="g5_t">5. 修改控件</string>
+    <string name="g5_b">打开模型并点按{edit}。拖动控件可移动，拉黄点可调整大小，点按控件可更改名称、颜色或输出。{invert}可让马达反向转动，限制最大功率可避免火车脱轨。{add}可放入新控件。最后点按{save}。</string>
+    <string name="g6_t">6. 更换声音</string>
+    <string name="g6_b">点按{edit}，再点按声音按钮。从列表中选择其他声音，或点按{my_sound}使用设备中的音频文件。点按{listen}可试听。然后点按{ok}和{save}。要给其他按钮配上声音，请将其作用设为：{does_sound}。</string>
+    <string name="g7_t">7. 序列</string>
+    <string name="g7_b">序列会自动执行各个步骤，例如让灯闪烁。编辑时点按{more}，再点按{sequences}，然后添加步骤。最后将某个按钮的作用设为：{does_sequence}。</string>
+    <string name="g8_t">8. 手柄</string>
+    <string name="g8_b">在设备设置中连接手柄。然后点按{edit}，点按某个控件，在最下方选择用来操控它的按键或摇杆。</string>
+    <string name="g9_t">9. 分享模型</string>
+    <string name="g9_b">在模型列表中点按 ⋮，再点按{export_file}，然后发送该文件。对方用{import_model}打开即可。您自己的音频文件不会包含在内。</string>
+    <string name="g10_t">如果无法使用</string>
+    <string name="g10_b">• 找不到 SBrick：检查电池，靠近一些，并关闭其他正在使用它的应用。\n• 能找到但无法连接：请关闭后重新通电。\n• 某个控件没有反应：它可能设置到了其他输出（第 2 步和第 5 步）。\n• SBrick 拒绝执行命令：可能设有密码。在 SBrick 标签页中打开它，点按{password}。</string>
 </resources>

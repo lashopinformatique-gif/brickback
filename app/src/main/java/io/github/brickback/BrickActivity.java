@@ -35,6 +35,8 @@ public final class BrickActivity extends BaseActivity {
             hub.saveBricks();
         })), Ui.lp(this, Ui.WRAP, 48, 0, 0, 0, 6, 0));
 
+        bar.addView(helpButton(), Ui.lp(this, 48, 48, 0, 0, 0, 6, 0));
+
         LinearLayout page = Ui.column(this);
         page.setFocusableInTouchMode(true); // keeps the keyboard closed until a field is tapped
         page.setPadding(Ui.dp(this, 16), Ui.dp(this, 12), Ui.dp(this, 16), Ui.dp(this, 20));

@@ -157,4 +157,25 @@
     <string name="w_steer">Sturen</string>
     <string name="w_turn">Draaien</string>
     <string name="w_winch">Lier</string>
+    <string name="help">Handleiding</string>
+    <string name="g1_t">1. Je SBrick toevoegen</string>
+    <string name="g1_b">Zet de SBrick aan en houd hem dichtbij. Open het tabblad SBrick, tik op {add_sbrick} en tik daarna in de lijst op de jouwe.</string>
+    <string name="g2_t">2. Ontdek wat waar is aangesloten</string>
+    <string name="g2_b">Tik op het tabblad SBrick op je SBrick. Hij heeft vier uitgangen. Houd een pijl naast een uitgang ingedrukt, kijk wat beweegt of oplicht en schrijf de naam op. Til de trein eerst op, zodat hij niet wegrijdt.</string>
+    <string name="g3_t">3. Een model maken</string>
+    <string name="g3_b">Tik op het tabblad {models} op {new_model} en kies wat het meest lijkt: trein, auto, kraan… Beweegt een bediening het verkeerde, wijzig dan de uitgang zoals uitgelegd in stap 5.</string>
+    <string name="g4_t">4. Spelen</string>
+    <string name="g4_b">Tik op een model om het bord te openen. De knop STOP stopt in één keer alle motoren, lichten en geluiden. Alles stopt ook als je de app verlaat: dat is de bedoeling.</string>
+    <string name="g5_t">5. De bediening aanpassen</string>
+    <string name="g5_b">Open het model en tik op {edit}. Sleep een bediening om te verplaatsen, trek aan de gele stip voor de grootte, tik erop om naam, kleur of uitgang te wijzigen. {invert} laat een motor andersom draaien en het maximale vermogen houdt de trein op de rails. {add} plaatst een nieuwe bediening. Sluit af met {save}.</string>
+    <string name="g6_t">6. De geluiden wijzigen</string>
+    <string name="g6_b">Tik op {edit} en daarna op de geluidsknop. Kies een ander geluid uit de lijst, of tik op {my_sound} om een audiobestand van je apparaat te gebruiken. {listen} speelt het af. Tik op {ok} en daarna op {save}. Wil je een andere knop een geluid geven, kies dan bij wat hij doet: {does_sound}.</string>
+    <string name="g7_t">7. Reeksen</string>
+    <string name="g7_b">Een reeks voert zelf stappen uit, zoals knipperlichten. Tik tijdens het bewerken op {more}, dan op {sequences}, en voeg de stappen toe. Stel daarna een knop in op: {does_sequence}.</string>
+    <string name="g8_t">8. Gamepad</string>
+    <string name="g8_b">Verbind de gamepad in de instellingen van je apparaat. Tik daarna op {edit}, tik op een bediening en kies onderaan de knop of stick die hem bestuurt.</string>
+    <string name="g9_t">9. Een model delen</string>
+    <string name="g9_b">Tik in de lijst met modellen op ⋮ en dan op {export_file}, en verstuur dat bestand. De ander opent het met {import_model}. Je eigen audiobestanden zitten er niet bij.</string>
+    <string name="g10_t">Als het niet werkt</string>
+    <string name="g10_b">• De SBrick wordt niet gevonden: controleer de batterij, kom dichterbij en sluit andere apps die hem gebruiken.\n• Hij wordt gevonden maar maakt geen verbinding: zet hem uit en weer aan.\n• Een bediening doet niets: die staat waarschijnlijk op een andere uitgang (stappen 2 en 5).\n• De SBrick weigert opdrachten: misschien heeft hij een wachtwoord. Open hem op het tabblad SBrick en tik op {password}.</string>
 </resources>

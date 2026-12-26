@@ -157,4 +157,25 @@
     <string name="w_steer">Skręt</string>
     <string name="w_turn">Obrót</string>
     <string name="w_winch">Wciągarka</string>
+    <string name="help">Przewodnik</string>
+    <string name="g1_t">1. Dodaj swój SBrick</string>
+    <string name="g1_b">Włącz SBrick i trzymaj go blisko. Otwórz kartę SBrick, dotknij {add_sbrick}, a potem wybierz swój z listy.</string>
+    <string name="g2_t">2. Sprawdź, co jest gdzie podłączone</string>
+    <string name="g2_b">Na karcie SBrick dotknij swojego SBricka. Ma on cztery wyjścia. Przytrzymaj strzałkę obok wyjścia, zobacz, co się rusza lub świeci, i wpisz nazwę. Najpierw podnieś pociąg, żeby nie odjechał.</string>
+    <string name="g3_t">3. Utwórz model</string>
+    <string name="g3_b">Na karcie {models} dotknij {new_model} i wybierz najbardziej podobny: pociąg, samochód, dźwig… Jeśli element porusza czymś innym, zmień jego wyjście zgodnie z krokiem 5.</string>
+    <string name="g4_t">4. Baw się</string>
+    <string name="g4_b">Dotknij modelu, aby otworzyć jego płytkę. Przycisk STOP natychmiast zatrzymuje wszystkie silniki, światła i dźwięki. Wszystko zatrzymuje się też po wyjściu z aplikacji: to celowe.</string>
+    <string name="g5_t">5. Zmień elementy sterujące</string>
+    <string name="g5_b">Otwórz model i dotknij {edit}. Przeciągnij element, aby go przesunąć, pociągnij żółtą kropkę, aby zmienić rozmiar, dotknij go, aby zmienić nazwę, kolor lub wyjście. {invert} obraca silnik w drugą stronę, a maksymalna moc pomaga utrzymać pociąg na torach. {add} wstawia nowy element. Na koniec {save}.</string>
+    <string name="g6_t">6. Zmień dźwięki</string>
+    <string name="g6_b">Dotknij {edit}, a potem przycisku dźwięku. Wybierz inny dźwięk z listy albo dotknij {my_sound}, aby użyć pliku audio z urządzenia. {listen} go odtwarza. Dotknij {ok}, a potem {save}. Aby dać dźwięk innemu przyciskowi, w jego działaniu wybierz: {does_sound}.</string>
+    <string name="g7_t">7. Sekwencje</string>
+    <string name="g7_b">Sekwencja sama wykonuje kroki, na przykład miganie świateł. Podczas edycji dotknij {more}, potem {sequences}, i dodaj kroki. Następnie ustaw przycisk na: {does_sequence}.</string>
+    <string name="g8_t">8. Gamepad</string>
+    <string name="g8_b">Połącz gamepad w ustawieniach urządzenia. Następnie dotknij {edit}, dotknij elementu i na samym dole wybierz przycisk lub gałkę, która nim steruje.</string>
+    <string name="g9_t">9. Udostępnij model</string>
+    <string name="g9_b">Na liście modeli dotknij ⋮, potem {export_file}, i wyślij ten plik. Druga osoba otwiera go przez {import_model}. Twoje własne pliki audio nie są dołączone.</string>
+    <string name="g10_t">Jeśli nie działa</string>
+    <string name="g10_b">• Nie znaleziono SBricka: sprawdź baterię, podejdź bliżej i zamknij inne aplikacje, które go używają.\n• Jest widoczny, ale się nie łączy: wyłącz go i włącz ponownie.\n• Element nic nie robi: pewnie jest ustawiony na inne wyjście (kroki 2 i 5).\n• SBrick odrzuca polecenia: może mieć hasło. Otwórz go na karcie SBrick i dotknij {password}.</string>
 </resources>

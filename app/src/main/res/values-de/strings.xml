@@ -157,4 +157,25 @@
     <string name="w_steer">Lenken</string>
     <string name="w_turn">Drehen</string>
     <string name="w_winch">Winde</string>
+    <string name="help">Anleitung</string>
+    <string name="g1_t">1. SBrick hinzufügen</string>
+    <string name="g1_b">Schalte den SBrick ein und halte ihn in der Nähe. Öffne den Tab SBrick, tippe auf {add_sbrick} und dann in der Liste auf deinen.</string>
+    <string name="g2_t">2. Herausfinden, was wo angeschlossen ist</string>
+    <string name="g2_b">Tippe im Tab SBrick auf deinen SBrick. Er hat vier Ausgänge. Halte neben einem Ausgang einen Pfeil gedrückt, schau, was sich bewegt oder leuchtet, und gib den Namen ein. Hebe den Zug vorher an, damit er nicht wegfährt.</string>
+    <string name="g3_t">3. Modell erstellen</string>
+    <string name="g3_b">Tippe im Tab {models} auf {new_model} und wähle das passendste: Zug, Auto, Kran… Wenn ein Bedienelement das Falsche bewegt, ändere seinen Ausgang wie in Schritt 5 beschrieben.</string>
+    <string name="g4_t">4. Spielen</string>
+    <string name="g4_b">Tippe auf ein Modell, um seine Platte zu öffnen. Die Taste STOP stoppt sofort alle Motoren, Lichter und Klänge. Auch beim Verlassen der App stoppt alles: Das ist Absicht.</string>
+    <string name="g5_t">5. Bedienelemente ändern</string>
+    <string name="g5_b">Öffne das Modell und tippe auf {edit}. Ziehe ein Bedienelement, um es zu verschieben, ziehe am gelben Punkt für die Größe, tippe darauf, um Namen, Farbe oder Ausgang zu ändern. {invert} lässt einen Motor andersherum laufen, und die maximale Leistung hält den Zug auf den Schienen. {add} fügt ein neues Element ein. Zum Schluss {save}.</string>
+    <string name="g6_t">6. Klänge ändern</string>
+    <string name="g6_b">Tippe auf {edit} und dann auf die Klangtaste. Wähle einen anderen Klang aus der Liste oder tippe auf {my_sound}, um eine Audiodatei von deinem Gerät zu nehmen. {listen} spielt ihn ab. Tippe auf {ok}, dann auf {save}. Um einer anderen Taste einen Klang zu geben, wähle als Funktion: {does_sound}.</string>
+    <string name="g7_t">7. Sequenzen</string>
+    <string name="g7_b">Eine Sequenz spielt Schritte von selbst ab, zum Beispiel Blinklicht. Tippe beim Bearbeiten auf {more}, dann auf {sequences}, und füge die Schritte hinzu. Stelle danach eine Taste ein auf: {does_sequence}.</string>
+    <string name="g8_t">8. Gamepad</string>
+    <string name="g8_b">Verbinde das Gamepad in den Einstellungen deines Geräts. Tippe dann auf {edit}, auf ein Bedienelement, und wähle ganz unten die Taste oder den Stick dafür.</string>
+    <string name="g9_t">9. Modell teilen</string>
+    <string name="g9_b">Tippe in der Modellliste auf ⋮ und dann auf {export_file}, und verschicke die Datei. Die andere Person öffnet sie mit {import_model}. Deine eigenen Audiodateien sind nicht enthalten.</string>
+    <string name="g10_t">Wenn es nicht klappt</string>
+    <string name="g10_b">• Der SBrick wird nicht gefunden: Prüfe die Batterie, geh näher heran und schließe andere Apps, die ihn benutzen.\n• Er wird gefunden, verbindet sich aber nicht: Schalte ihn aus und wieder ein.\n• Ein Bedienelement tut nichts: Es ist wohl auf einen anderen Ausgang eingestellt (Schritte 2 und 5).\n• Der SBrick lehnt Befehle ab: Vielleicht hat er ein Passwort. Öffne ihn im Tab SBrick und tippe auf {password}.</string>
 </resources>

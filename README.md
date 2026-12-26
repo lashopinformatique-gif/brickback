@@ -29,6 +29,7 @@ BrickBack keeps everything on your phone. It has no account, no ads, no tracking
 - **Gamepad** support: sticks, triggers and buttons.
 - **Battery voltage** and temperature of each SBrick.
 - **Share a model** as a small file. Your Bluetooth addresses are not in it.
+- **Built-in guide**: tap the question mark.
 - **10 languages**: English, French, Spanish, German, Dutch, Italian, Portuguese, Polish, Russian, Simplified Chinese.
 
 A big STOP button is always there. Everything also stops when you leave the app, when a gamepad switches off, or when the connection is lost.

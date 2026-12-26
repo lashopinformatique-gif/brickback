@@ -33,6 +33,7 @@
             android:name=".BrickActivity"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".GuideActivity" />
         <activity
             android:name=".PlayActivity"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation" />

@@ -239,11 +239,12 @@ public final class PlayActivity extends BaseActivity implements PadView.Listener
 
     private void more() {
         String[] items = {getString(R.string.sbricks_of_model), getString(R.string.sequences),
-                getString(profile.portrait ? R.string.to_landscape : R.string.to_portrait)};
+                getString(profile.portrait ? R.string.to_landscape : R.string.to_portrait), getString(R.string.help)};
         dialog(profile.name).setItems(items, (d, i) -> {
             if (i == 0) slots();
             else if (i == 1) new SequenceDialogs(this).list();
-            else turn();
+            else if (i == 2) turn();
+            else guide();
         }).show();
     }
 

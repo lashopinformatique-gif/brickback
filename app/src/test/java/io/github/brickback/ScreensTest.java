@@ -246,6 +246,10 @@ public class ScreensTest {
             shoot(root(h), "lang-" + l + "-home");
             BrickActivity b = Robolectric.buildActivity(BrickActivity.class, new Intent().putExtra("address", "00:07:80:11:22:33")).setup().visible().get();
             shoot(root(b), "lang-" + l + "-brick");
+            find(root(h), "?").performClick();
+            assertEquals(GuideActivity.class.getName(), Shadows.shadowOf(h).getNextStartedActivity().getComponent().getClassName());
+            GuideActivity g = Robolectric.buildActivity(GuideActivity.class).setup().visible().get();
+            shoot(root(g), "lang-" + l + "-guide");
             PlayActivity a = play(p, true);
             List<Control> all = a.profile.controls;
             for (Control c : all) a.onEdit(c);

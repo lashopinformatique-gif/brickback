@@ -157,4 +157,25 @@
     <string name="w_steer">Diriger</string>
     <string name="w_turn">Pivoter</string>
     <string name="w_winch">Treuil</string>
+    <string name="help">Guide</string>
+    <string name="g1_t">1. Ajouter votre SBrick</string>
+    <string name="g1_b">Mettez le SBrick sous tension et gardez-le près de vous. Ouvrez l\'onglet SBrick, touchez {add_sbrick}, puis touchez le vôtre dans la liste.</string>
+    <string name="g2_t">2. Trouver ce qui est branché où</string>
+    <string name="g2_b">Dans l\'onglet SBrick, touchez votre SBrick. Il a quatre sorties. Gardez une flèche enfoncée à côté d\'une sortie, regardez ce qui bouge ou s\'allume, puis écrivez son nom. Soulevez d\'abord le train pour qu\'il ne parte pas tout seul.</string>
+    <string name="g3_t">3. Créer un modèle</string>
+    <string name="g3_b">Dans l\'onglet {models}, touchez {new_model} et choisissez ce qui ressemble le plus au vôtre : train, auto, grue… Si une commande fait bouger la mauvaise chose, changez sa sortie comme à l\'étape 5.</string>
+    <string name="g4_t">4. Jouer</string>
+    <string name="g4_b">Touchez un modèle pour ouvrir sa planche. Le bouton STOP arrête d\'un coup tous les moteurs, les lumières et les sons. Tout s\'arrête aussi quand vous quittez l\'app : c\'est voulu.</string>
+    <string name="g5_t">5. Modifier les commandes</string>
+    <string name="g5_b">Ouvrez le modèle et touchez {edit}. Glissez une commande pour la déplacer, tirez son point jaune pour l\'agrandir, touchez-la pour changer son nom, sa couleur ou sa sortie. {invert} fait tourner un moteur dans l\'autre sens, et la puissance maximale aide le train à rester sur les rails. {add} met une nouvelle commande. Terminez avec {save}.</string>
+    <string name="g6_t">6. Changer les sons</string>
+    <string name="g6_b">Touchez {edit}, puis le bouton du son. Choisissez un autre son dans la liste, ou touchez {my_sound} pour prendre un fichier audio de votre appareil. {listen} le fait jouer. Touchez {ok}, puis {save}. Pour donner un son à un autre bouton, réglez ce qu\'il fait à : {does_sound}.</string>
+    <string name="g7_t">7. Les séquences</string>
+    <string name="g7_b">Une séquence enchaîne des étapes toute seule, comme des lumières qui clignotent. Pendant la modification, touchez {more}, puis {sequences}, et ajoutez les étapes. Réglez ensuite un bouton à : {does_sequence}.</string>
+    <string name="g8_t">8. Manette de jeu</string>
+    <string name="g8_b">Connectez la manette de jeu dans les réglages de votre appareil. Touchez ensuite {edit}, touchez une commande et, tout en bas, choisissez le bouton ou le manche qui la dirige.</string>
+    <string name="g9_t">9. Partager un modèle</string>
+    <string name="g9_b">Dans la liste des modèles, touchez ⋮ puis {export_file}, et envoyez ce fichier. L\'autre personne l\'ouvre avec {import_model}. Vos propres fichiers audio n\'y sont pas inclus.</string>
+    <string name="g10_t">Si ça ne marche pas</string>
+    <string name="g10_b">• Le SBrick est introuvable : vérifiez ses piles, approchez-vous et fermez toute autre app qui l\'utilise.\n• Il est trouvé, mais ne se connecte pas : éteignez-le et rallumez-le.\n• Une commande ne fait rien : elle est sans doute réglée sur une autre sortie (étapes 2 et 5).\n• Le SBrick refuse les commandes : il a peut-être un mot de passe. Ouvrez-le dans l\'onglet SBrick et touchez {password}.</string>
 </resources>
